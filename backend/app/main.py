@@ -15,6 +15,8 @@ async def lifespan(app: FastAPI):
     from .database import SessionLocal
     from .auth import get_password_hash
 
+import utils.transport
+import utils.session
     db = SessionLocal()
     try:
         # Check if admin exists
