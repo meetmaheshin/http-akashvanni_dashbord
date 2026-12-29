@@ -6,16 +6,13 @@ __pycache__/
 .Python
 venv/
 ENV/
-.env
 *.db
 
 # Node
 node_modules/
 dist/
-.env.local
 
 # IDE
-.vscode/
 .idea/
 
 # OS
@@ -34,3 +31,4 @@ rzp-key.csv
 
 # SMS logs with account IDs
 sms-log-*.csv
+config.bat
